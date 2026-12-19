@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="loyiha 1"/>
+        <attribute name="authors" value="IT Park Bogot 9"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-19 03:15:03 "/>
+        <attribute name="created" value="SVQgUGFyayBCb2dvdCA5O0RFU0tUT1AtVkpQTExERDsyMDI2LTEyLTE5OyIwMzowNTozNyAiOzM1MjI="/>
+        <attribute name="edited" value="SVQgUGFyayBCb2dvdCA5O0RFU0tUT1AtVkpQTExERDsyMDI2LTEyLTE5OyIwMzoxNTowMyAiOzE7MzYyNA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b, natija" type="Integer" array="False" size=""/>
+            <declare name="amal" type="String" array="False" size=""/>
+            <output expression="&quot;Birinchi sonni kiriting:&quot;" newline="True"/>
+            <input variable="a"/>
+            <output expression="&quot;Ikkinchi sonni kiriting:&quot;" newline="True"/>
+            <input variable="b"/>
+            <output expression="&quot;Amalni kiriting (+ yoki -):&quot;" newline="True"/>
+            <input variable="amal"/>
+            <if expression="amal=&quot;+&quot;">
+                <then>
+                    <assign variable="natija" expression="a+b"/>
+                </then>
+                <else>
+                    <assign variable="natija" expression="a-b"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
